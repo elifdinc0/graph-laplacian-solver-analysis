@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite this independent undergraduate software project if you use its code or measurements."
+type: software
+title: "Graph Laplacian Systems: An Experimental Study of Solver Performance, Convergence, and Graph Topology"
+authors:
+  - name: "Graph Laplacian Systems contributors"
+version: 1.0.0
+license: MIT
+abstract: >-
+  A reproducible comparison of sparse direct solution, conjugate gradient and
+  Jacobi-preconditioned conjugate gradient on grounded graph Laplacians.
+keywords:
+  - graph Laplacian
+  - conjugate gradient
+  - preconditioning
+  - numerical linear algebra

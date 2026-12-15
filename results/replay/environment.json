@@ -1,0 +1,35 @@
+{
+  "start_utc": "2026-12-15T11:05:35.724336+00:00",
+  "python": "3.13.7",
+  "system": "Darwin",
+  "release": "26.2",
+  "architecture": "arm64",
+  "thread_requests": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1"
+  },
+  "versions": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "networkx": "3.7",
+    "pandas": "3.1.2",
+    "matplotlib": "3.11.2"
+  },
+  "master_seed": 20261215,
+  "timed_repeats": 6,
+  "primary_rtol": 1e-08,
+  "source_sha256": {
+    "experiments/design.py": "285939e533376021a65bbdaf26dd84ec83db3fa9adab64e60d326eeac7d445a5",
+    "experiments/protocol.md": "79bb4090ff548946bb7f7d9774472613092bb7509c87b0054eb12bebe3be730a",
+    "experiments/run.py": "3a3a20cd683efe4da4c6f3565959a6b38aebd1dc5a878aa47955fb04af87c647",
+    "experiments/summary.py": "43cb0032d7287c54f5c7bdec11bdd17cfb8e9a519a6bbbd8cbc290d8df420dde",
+    "src/__init__.py": "6c32424e79f5faf95d6a86cfe72fc26454041f63f7b37bc202744677b12b2861",
+    "src/graphs.py": "587cb9a5a576a9bc2f8a7a876289ae8200d9e3d40360a9cfd920673121ba610d",
+    "src/solvers.py": "87c3504c7e8724da0b76af8f2b6334aaae58163f383524195d8f85fc7d6a73d9",
+    "src/spectrum.py": "d02d58a29b8641e0a68081b9773a3814474235040b819a67aae0285634466b57"
+  },
+  "end_utc": "2026-12-15T11:06:17.178754+00:00"
+}
